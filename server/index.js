@@ -11,7 +11,7 @@ app.use(cors());
 app.use(express.json());
 
 app.get("/", (req, res) => {
-  res.send("Bujji backend server is running! 💚✨");
+  res.send("Backend server is running! 💚✨");
 });
 
 const PORT = process.env.PORT || 5000;
